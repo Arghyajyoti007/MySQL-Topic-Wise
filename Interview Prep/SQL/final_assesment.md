@@ -4,7 +4,7 @@
 **Platform:** MySQL 8.0+  
 **Format:** 20 questions · 100 marks · one question at a time
 
-## Final result
+## Final result  
 
 | Metric | Result |
 |---|---:|
